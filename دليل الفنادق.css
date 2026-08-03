@@ -1,0 +1,169 @@
+body {
+  font-family: 'Tajawal', sans-serif;
+  background-color: white;
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+}
+
+/* الشريط العلوي */
+.navbar {
+  background-color: #769890;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar nav a {
+  color: black;
+  text-decoration: none;
+  margin-left: 25px;
+  font-size: 18px;
+}
+
+.home-icon img {
+  width: 25px;
+  height: 25px;
+}
+
+/* الشعار */
+.logo {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.logo img {
+  height: 200px;
+  width: auto;
+}
+
+/* قائمة الترتيب */
+.sort-container {
+  margin: 20px;
+  text-align: right;
+}
+
+.sort-container select {
+  padding: 8px 12px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: none;
+  background-color: #769890;
+  cursor: pointer;
+}
+
+/* كرت الفندق */
+.hotel-card {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: flex-start;
+  background-color: white;
+  margin: 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  padding: 20px;
+  gap: 20px;
+}
+
+.hotel-card img {
+  width: 220px;
+  height: 160px;
+  border-radius: 15px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.hotel-info {
+  flex: 1;
+  text-align: right;
+  position: relative;
+}
+
+.hotel-info h2 {
+  margin-top: 0;
+}
+
+.details-button {
+  color: black;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  display: inline-block;
+  transition: background-color 0.3s;
+}
+
+.details-button:hover {
+  background-color: #5f7f77;
+}
+
+.heart-container {
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.heart {
+  cursor: pointer;
+  font-size: 24px;
+  color: gray;
+  transition: color 0.3s;
+}
+
+.heart.active {
+  color: red;
+}
+
+.favorite-message {
+  background-color: #f8f8f8;
+  color: #333;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  display: none;
+  white-space: nowrap;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.favorite-message.show {
+  display: block;
+}
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 15px;
+  background-color: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+@media (max-width: 768px) {
+  .image-slider img {
+    height: 180px;
+  }
+
+  iframe {
+    width: 100% !important;
+    height: 300px !important;
+  }
+
+  .rating {
+    font-size: 16px;
+  }
+
+  textarea, input[type="text"], input[type="date"], input[type="number"] {
+    font-size: 14px;
+  }
+
+  h1, h2, h3 {
+    font-size: 20px;
+  }
+
+  .submit-btn, button {
+    width: 100%;
+    font-size: 16px;
+  }
+}

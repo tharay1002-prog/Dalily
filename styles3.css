@@ -1,0 +1,123 @@
+body {
+  font-family: 'Tajawal', sans-serif;
+  text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.6);
+  margin: 0; 
+  padding: 100; 
+  direction: rtl; 
+  background-color: white; 
+}
+
+.top-green-bar {
+background-color: #7a9c91;
+height: 40px;
+width: 100%;
+}
+
+.container {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  width: 93%;
+  margin: auto;
+  border-radius: 20px;
+  padding: 50px;
+  position: relative;
+}
+
+.form {
+  width: 42%;
+  background-color: #7a9c91;
+  padding: 30px;
+  border-radius: 20px;
+  color: white;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.6);
+  gap: 15px;
+}
+
+.form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.back-arrow-inside {
+  position: absolute; 
+  top: 20px; 
+  right: 40px;  
+}
+
+.back-arrow-inside img {
+  width: 35px; 
+  height: 35px; 
+  cursor: pointer; 
+}
+
+label {
+  display: block;
+  margin: 15px 0 5px;
+  font-weight: bold;
+}
+
+input {
+  width: 90%;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  font-size: 18px;
+  margin-bottom: 10px;
+  margin-top: 5px;
+  box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.6);
+}
+
+button {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 20px;
+  padding: 10px 50px;
+  border: none;
+  border-radius: 25px;
+  background-color:white;
+  color:#7a9c91;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.6);
+}
+
+
+button:hover {
+  background-color: #d0d0d0;
+}
+
+.logo {
+  width: 50%;
+  text-align: center;
+}
+
+.logo img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+  max-width: 400px;
+}
+
+/* تنسيق تغيير كلمة السر */
+.forgot-password-link {
+  margin-top: 20px;       /* إضافة مسافة بين الزر والرابط */
+
+}
+
+.forgot-password-link a {
+    color: white;          /* تعيين لون ابيض للرابط */
+    text-decoration: none;   /* إزالة الخط السفلي الافتراضي */
+  }
+
+.forgot-password-link a:hover {
+  text-decoration: none;
+  color: #e0e0e0; /* لون أفتح عند التمرير (اختياري) */
+}
+ 

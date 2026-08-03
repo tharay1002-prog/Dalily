@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>Dlely- Home Page</title>
+  <link rel="stylesheet" href="Main page2.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- الهيدر -->
+  <div class="header"></div>
+
+  <!-- اللوقو -->
+  <div class="logo-container">
+    <img src="لوقو.jpg" alt="شعار دليلي">
+  </div>
+
+  <!-- الكروت -->
+  <div class="card-container">
+
+    <a href="Manasik Al-Hajj.html">
+      <div class="card">
+      <img src="مناسك_الحج.png" alt="مناسك الحج">
+      <p>Manasik Al-Hajj</p>
+    </div> </a>
+
+    <a href="Manasik Al-Umrah.html">
+      <div class="card">
+      <img src="مناسك العمره.png" alt="مناسك العمره">
+      <p>Manasik Al-Umrah</p>
+    </div></a>
+
+  <a href="دليل الفنادق">
+    <div class="card">
+    <img src="دليل الفنادق.png" alt="دليل الفنادق">
+    <p>Hotel Guide</p>
+  </div></a>
+
+    <a href="Azkar.html"><div class="card">
+      <img src="الاذكار.png" alt="الاذكار">
+      <p>Remembrances(Azkar)</p>
+    </div></a>
+
+    <a href="Dua.html"><div class="card">
+      <img src="الادعيه.png" alt="الادعيه">
+      <p>Duas</p>
+    </div></a>
+
+    <a href="دليل الحرم"><div class="card">
+      <img src="دليل الحرم.png" alt="دليل الحرم">
+      <p>Harams Guide</p>
+    </div></a>
+    
+  </div>
+
+  <!-- أيقونة المستخدم -->
+  <div class="user-icon" onclick="toggleSidebar()">
+    <img src="user_icon.png" alt="أيقونة المستخدم">
+  </div>
+
+  <!-- طبقة التعتيم -->
+  <div class="overlay" id="overlay" onclick="closeSidebar()"></div>
+
+  <!-- القائمة الجانبية -->
+  <div class="sidebar" id="sidebar">
+    <div class="sidebar-content">
+      <img src="user_icon.png" alt="الصورة الشخصية" class="profile-img">
+      
+      <!-- عنوان إدارة الحساب -->
+      <h3 class="sidebar-title"> Account Management</h3>
+      <a href="personal information.html" class="sidebar-btn">
+        <img src="user_icon.png" alt="أيقونة"> Personal lnformation 
+      </a>
+
+      <!-- عنوان الإعدادات -->
+     <h3 class="sidebar-title">Settings</h3>
+
+
+    <a href="choose the language.html" class="sidebar-btn">
+      <img src="language.png" alt="ايقونه" >Change Language 
+    </a>
+
+  <a href="About the Website.html" class="sidebar-btn">
+  <img src="overview.png" alt="أيقونة">  About the Website 
+  </a>
+    </div>
+
+    <!-- زر تسجيل الخروج -->
+     <a href="English.html">
+       <p class="logout-text">Log Out </p></a>
+  </div>
+
+  <script>
+    function toggleSidebar() {
+      document.getElementById("sidebar").classList.add("active");
+      document.getElementById("overlay").classList.add("active");
+    }
+
+    function closeSidebar() {
+      document.getElementById("sidebar").classList.remove("active");
+      document.getElementById("overlay").classList.remove("active");
+    }
+  </script>
+
+</body>
+</html>

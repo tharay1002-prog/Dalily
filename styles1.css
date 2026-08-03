@@ -1,0 +1,180 @@
+
+/* تنسيق عام للصفحة */
+body {
+    margin: 0; /* إزالة الهوامش */
+    padding: 0; /* إزالة المسافات الداخلية */
+    font-family: 'Tajawal', sans-serif; /* نوع الخط */
+    text-align: center; /* محاذاة المحتوى للوسط */
+    direction: rtl; /* اتجاه الصفحة من اليمين لليسار */
+    background-color: white; /* خلفية الصفحة بيضاء */
+}
+
+/* الشريط الأخضر العلوي (تقدرين تضيفينه لو تبين شريط في أعلى الصفحة) */
+.top-green-bar {
+    background-color: #7a9c91; /* لون أخضر فاتح */
+    height: 40px; /* ارتفاعه */
+    width: 100%; /* عرضه كامل الصفحة */
+}
+
+/* القسم العلوي الأبيض اللي فيه الشعار والنص */
+.top-section {
+    background-color: white;
+    height: 50vh; /* ارتفاعه 40% من ارتفاع الشاشة */
+    display: flex; /* استخدام فليكس لتنسيق المحتوى */
+    flex-direction: column; /* ترتيب العناصر عموديًا */
+    justify-content: center; /* توسيط عمودي */
+    align-items: center; /* توسيط أفقي */
+    position: relative; /* ضروري عشان نثبت أيقونة اللغة في الزاوية */
+}
+
+/* أيقونة اللغة */
+.language-icon {
+    position: absolute; /* نثبتها فوق */
+    top: 15px; /* تبعد 15 بكسل من الأعلى */
+    right: 15px; /* وتبعد 15 بكسل من اليمين */
+    font-size: 10px; /* حجم الأيقونة */
+    cursor: pointer; /* شكل المؤشر يتحول إلى يد */
+}
+
+.language-icon img{
+    width: 20px;
+    height: 20px;
+}
+
+/* قائمة اللغة المنسدلة */
+.language-menu {
+    display: none; /* نخفيها في البداية */
+    position: absolute; /* تثبيت تحت الأيقونة */
+    top: 40px;
+    right: 15px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2); /* ظل خفيف */
+    z-index: 999; /* تظهر فوق كل شيء */
+    padding: 5px 0;
+}
+
+/* الروابط داخل قائمة اللغة */
+.language-menu a {
+    display: block;
+    padding: 8px 15px;
+    text-decoration: none;
+    color: #39564d;
+    font-size: 14px;
+}
+
+.language-menu a:hover {
+    background-color: #f2f2f2; /* لون عند التمرير */
+}
+
+/* تنسيق الشعار */
+.logo img {
+    width: 50%; /* حجم الشعار */
+    height: auto;
+    margin-top: 5px; /*  رفعه شوي اذا حطينا سالب واذا كان موجب ينزل */
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* النص الترحيبي */
+.welcome-text {
+    color: #000; /* أسود */
+    font-size: 18px;
+    margin-top: 10px; /* مسافة بينه وبين الشعار */
+}
+
+/* القسم الأخضر اللي في الأسفل */
+.bottom-section {
+    background-color: #7a9c91;
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* المحتوى يبدأ من الأعلى */
+    padding-top: 40px; /* مسافة من الأعلى */
+    border-top-left-radius: 30% 10%; /* حواف منحنية */
+    border-top-right-radius: 30% 10%;
+}
+
+/* الفقرة داخل القسم الأخضر */
+.content p {
+    font-size: 24px;
+    color: white;
+    margin-bottom: 30px;
+}
+
+/* تنسيق الأزرار */
+.btn {
+    background-color: white;
+    border: none;
+    color: #6e8b74;
+    padding: 12px 0;
+    margin: 15px auto;
+    font-size: 23px;
+    cursor: pointer;
+    border-radius: 20px;
+    display: block;
+    width: 260px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #5a7861;
+    color: white;
+}
+
+/* زر تسجيل الدخول (مفرغ بخط أبيض) */
+.btn-outline {
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+/* رابط إنشاء حساب */
+.create-account {
+    color: white;
+    margin-top: 15px;
+    font-size: 14px;
+    cursor: pointer;
+}
+a {
+    text-decoration: none;
+}
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 15px;
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    position: relative;
+  }
+  @media (max-width: 768px) {
+    .image-slider img {
+      height: 180px;
+    }
+  
+    iframe {
+      width: 100% !important;
+      height: 300px !important;
+    }
+  
+    .rating {
+      font-size: 16px;
+    }
+  
+    textarea, input[type="text"], input[type="date"], input[type="number"] {
+      font-size: 14px;
+    }
+  
+    h1, h2, h3 {
+      font-size: 20px;
+    }
+  
+    .submit-btn, button {
+      width: 100%;
+      font-size: 16px;
+    }
+  }

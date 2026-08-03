@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <title>Hajj Rituals</title>
+  <link rel="stylesheet" href="Manasik Al-Hajj.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <header class="navbar">
+    <div class="home-icon">
+      <a href="main page.html">
+        <img src="home.png" alt="home" />
+      </a>
+    </div>
+    <nav>
+      <a href="Manasik Al-Hajj.html">Manasik Al-Hajj</a>
+      <a href="Manasik Al-Umrah.html">Manasik Al-Umrah</a>
+      <a href="#">Hotel Guide</a>
+      <a href="#">Harams Guide</a>
+      <a href="Azkar.html">Remembrances(Azkar)</a>
+      <a href="Dua.html">Duas</a>
+    </nav>
+  </header>
+
+  <!-- Logo -->
+  <div class="logo">
+    <img src="لوقو.jpg" alt="Dlely Logo" class="logo-img">
+  </div>
+
+  <!-- Main Content -->
+  <div class="content-wrapper">
+
+    <!-- Rituals List -->
+    <div class="steps-list">
+      <div class="manasik-title">
+        <h1>Manasik Al-Hajj</h1>
+      </div>
+      <ul class="steps">
+        <li class="step" onclick="showContent('ihram')">1- Ihram</li>
+        <li class="step" onclick="showContent('tawaf')">2- Tawaf of the Kaaba</li>
+        <li class="step" onclick="showContent('sai')">3- Sai between Safa and Marwah</li>
+        <li class="step" onclick="showContent('arafa')">4- Day of Arafat</li>
+        <li class="step" onclick="showContent('muzdalifah')">5- Staying in Muzdalifah</li>
+        <li class="step" onclick="showContent('naher')">6- Day of Sacrifice</li>
+        <li class="step" onclick="showContent('tashreeq')">7- Days of Tashreeq</li>
+        <li class="step" onclick="showContent('wada')">8- Tawaf of Farewell</li>
+      </ul>
+    </div>
+
+    <!-- Rituals Content -->
+    <div class="content-text">
+      <div id="ihram" class="manasik-info">
+        <h2 class="title">Ihram</h2>
+        <p>
+          The pilgrim assumes the state of Ihram from the designated Miqat (a specific place), wearing the Ihram garments (for men: a non-stitched Izar and Rida, for women: any modest clothing without covering the face and hands).<br><br>
+          • The pilgrim intends to perform Hajj in their heart and says:<br>
+          <strong>“Labbayk Allahumma Hajj”</strong><br><br>
+          • Then they repeat the Talbiyah:<br>
+          <strong>“Labbayk Allahumma Labbayk, Labbayk la sharika laka Labbayk, Inna al-hamda wal-ni’mah laka wal-mulk, la sharika laka”</strong>
+        </p>
+      </div>
+
+      <div id="tawaf" class="manasik-info" style="display:none;">
+        <h2 class="title">Tawaf of the Kaaba (Tawaf al-Qudum)</h2>
+        <p>
+          • Upon arriving in Mecca, the pilgrim heads to the Masjid al-Haram and performs Tawaf around the Kaaba seven times, starting from the Black Stone.<br><br>
+          • It is recommended to kiss the Black Stone if possible, or to point at it.<br><br>
+          • After Tawaf, the pilgrim prays two Rak'ahs behind the Maqam Ibrahim if possible.
+        </p>
+      </div>
+
+      <div id="sai" class="manasik-info" style="display:none;">
+        <h2 class="title">Sai between Safa and Marwah</h2>
+        <p>
+          • After Tawaf, the pilgrim performs the Sai between the hills of Safa and Marwah seven times, recalling the search of Hajar (may Allah be pleased with her) for water.<br><br>
+          • The Sai starts from Safa and ends at Marwah.
+        </p>
+      </div>
+
+      <div id="arafa" class="manasik-info" style="display:none;">
+        <h2 class="title">Day of Arafat (9th of Dhu al-Hijjah)</h2>
+        <p>
+          • The pilgrim heads to the Mount of Arafat and stands there from midday until sunset, which is the most important part of Hajj.<br><br>
+          • The pilgrim makes abundant supplications and prays to Allah.<br><br>
+          • After sunset, the pilgrim proceeds to Muzdalifah to spend the night and collect pebbles for the Jamarat.
+        </p>
+      </div>
+
+      <div id="muzdalifah" class="manasik-info" style="display:none;">
+        <h2 class="title">Staying in Muzdalifah (Night of the 10th of Dhu al-Hijjah)</h2>
+        <p>
+          • The pilgrim performs the Maghrib and Isha prayers together (Maghrib is 3 Rak'ahs and Isha is 2 Rak'ahs).<br><br>
+          • The pilgrim collects seven pebbles for throwing at the Jamarat.<br><br>
+          • The pilgrim spends the night in Muzdalifah until dawn (the weak and elderly are allowed to leave after midnight).
+        </p>
+      </div>
+
+      <div id="naher" class="manasik-info" style="display:none;">
+        <h2 class="title">Day of Sacrifice (10th of Dhu al-Hijjah - First Day of Eid)</h2>
+        <p>
+          This day includes four main actions:<br><br>
+          1. Throwing seven pebbles at the largest Jamarah.<br><br>
+          2. Sacrificing the Hadi (only for those performing Tamattu' and Qiran, while the individual Hajj does not require Hadi).<br><br>
+          3. Shaving or trimming the hair (shaving is preferred for men, and women should trim a small portion of their hair).<br><br>
+          4. Performing Tawaf al-Ifadah and Sai (after this, the pilgrim is permitted to do everything except marital relations).
+        </p>
+      </div>
+
+      <div id="tashreeq" class="manasik-info" style="display:none;">
+        <h2 class="title">Days of Tashreeq</h2>
+        <p>
+          The Days of Tashreeq (11th, 12th, and 13th of Dhu al-Hijjah):<br><br>
+          • Spending the night in Mina each night.<br>
+          • Throwing pebbles at the three Jamarat after midday each day:<br>
+          &nbsp;&nbsp;• The Small Jamarah (7 pebbles)<br>
+          &nbsp;&nbsp;• The Middle Jamarah (7 pebbles)<br>
+          &nbsp;&nbsp;• The Largest Jamarah (7 pebbles)<br><br>
+          • Those who wish to leave Mina early can do so after throwing the pebbles on the 12th of Dhu al-Hijjah before sunset, while others can stay another night and throw on the 13th.
+        </p>
+      </div>
+
+      <div id="wada" class="manasik-info" style="display:none;">
+        <h2 class="title">Tawaf of Farewell</h2>
+        <p>
+          • When the Hajj is completed, the pilgrim goes to Mecca to perform the Tawaf of Farewell (seven rounds around the Kaaba) before departing Mecca.<br><br>
+          (This concludes the Hajj rituals. May Allah accept and ease the pilgrimage for all.)
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function showContent(contentId) {
+      var allContents = document.querySelectorAll('.manasik-info');
+      allContents.forEach(function(content) {
+        content.style.display = 'none';
+      });
+
+      var contentToShow = document.getElementById(contentId);
+      contentToShow.style.display = 'block';
+
+      var steps = document.querySelectorAll('.step');
+      steps.forEach(function(step) {
+        step.classList.remove('active');
+      });
+
+      var activeStep = document.querySelector('[onclick="showContent(\'' + contentId + '\')"]');
+      activeStep.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
+``

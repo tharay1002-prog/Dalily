@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <title>Umrah Rituals</title>
+  <link rel="stylesheet" href="Manasik Al-Hajj.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <header class="navbar">
+    <div class="home-icon">
+      <a href="main page.html">
+        <img src="home.png" alt="home" />
+      </a>
+    </div>
+    <nav>
+      <a href="Manasik Al-Hajj.html">Manasik Al-Hajj</a>
+      <a href="Manasik Al-Umrah.html">Manasik Al-Umarh</a>
+      <a href="#">Hotel Guide</a>
+      <a href="#">Harams Guide</a>
+      <a href="Azkar.html">Remembrances(Azkar)</a>
+      <a href="Dua.html">Duas</a>
+    </nav>
+  </header>
+
+  <!-- Logo -->
+  <div class="logo">
+    <img src="لوقو.jpg" alt="Dleli Logo" class="logo-img">
+  </div>
+
+  <!-- Content -->
+  <div class="content-wrapper">
+
+    <!-- Rituals List -->
+    <div class="steps-list">
+      <!-- Rituals Title -->
+      <div class="main-title">
+        <h1>Manasik Al-Umarh</h1>
+      </div>
+      <ul class="steps">
+        <li class="step" onclick="showContent('ihram')">1- Ihram</li>
+        <li class="step" onclick="showContent('tawaf')">2- Tawaf around the Kaaba</li>
+        <li class="step" onclick="showContent('sai')">3- Sa'i between Safa and Marwa</li>
+        <li class="step" onclick="showContent('arafa')">4- Shaving or trimming</li>
+      </ul>
+    </div>
+
+    <!-- Text for Each Ritual (Changes when clicked) -->
+    <div class="content-text">
+      <div id="ihram" class="manasik-info">
+        <h2 class="title">Ihram</h2>
+        <p>
+          • The pilgrim begins the Ihram from the designated station according to their location. Men wear a white izar and rida, while women wear a modest covering without adornment.<br><br>
+          • The pilgrim intends the Umrah in their heart and says: <strong>“Labbayk Umrah”</strong> then repeats:<br>
+          <strong>“Labbayk Allahumma labbayk, labbayk la sharika laka labbayk, innal-hamda wa-ni’mata laka wal-mulk, la sharika laka”</strong>
+        </p>
+      </div>
+
+      <div id="tawaf" class="manasik-info" style="display:none;">
+        <h2 class="title">Tawaf around the Kaaba</h2>
+        <p>
+          • Upon arriving in Mecca, the pilgrim enters the Grand Mosque heading toward the Kaaba to begin the Tawaf.<br><br>
+          • The pilgrim walks around the Kaaba seven times, starting from the Black Stone.<br><br>
+          • It is recommended to kiss the Black Stone if possible, or to gesture toward it.<br><br>
+          • After finishing, the pilgrim prays two rak'ahs behind the Maqam Ibrahim if possible.
+        </p>
+      </div>
+
+      <div id="sai" class="manasik-info" style="display:none;">
+        <h2 class="title">Sa'i between Safa and Marwa</h2>
+        <p>
+          • After Tawaf, the pilgrim heads to Safa to begin the Sa'i between Safa and Marwa for seven rounds.<br><br>
+          • The journey starts from Safa and ends at Marwa, remembering the search for water by Hajar.
+        </p>
+      </div>
+
+      <div id="arafa" class="manasik-info" style="display:none;">
+        <h2 class="title">Shaving or Trimming</h2>
+        <p>
+          • After the Sa'i, the man shaves his head completely or trims it, while the woman only cuts a small portion from the end of her hair.<br><br>
+          • The pilgrim then removes the Ihram, and the Umrah rituals are complete.<br><br>
+          <strong>(Thus, the pilgrim has completed their Umrah, may Allah accept from us and you the good deeds)</strong>
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script>
+    function showContent(contentId) {
+      // Hide all rituals
+      var allContents = document.querySelectorAll('.manasik-info');
+      allContents.forEach(function(content) {
+        content.style.display = 'none';
+      });
+
+      // Show the selected content
+      var contentToShow = document.getElementById(contentId);
+      contentToShow.style.display = 'block';
+
+      // Highlight the active ritual
+      var steps = document.querySelectorAll('.step');
+      steps.forEach(function(step) {
+        step.classList.remove('active');
+      });
+
+      // Add highlight to the active ritual
+      var activeStep = document.querySelector('[onclick="showContent(\'' + contentId + '\')"]');
+      activeStep.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <title>Duas</title>
+  <link rel="stylesheet" href="Manasik Al-Hajj.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="navbar">
+    <div class="home-icon">
+      <a href="main page.html">
+        <img src="home.png" alt="home" />
+      </a>
+    </div>
+    <nav>
+      <a href="Manasik Al-Hajj.html">Manasik Al-Hajj</a>
+      <a href="Manasik Al-Umrah.html">Manasik Al-Umrah</a>
+      <a href="#">Hotels Guide</a>
+      <a href="#">Haram Guide</a>
+      <a href="Azkar.html">Remembrances(Azkar)</a>
+      <a href="Dua.html">Duas</a>
+    </nav>
+  </header>
+
+  <!-- Logo -->
+  <div class="logo">
+    <img src="لوقو.jpg" alt="Dalily Logo" class="logo-img">
+  </div>
+
+  <!-- Content -->
+  <div class="content-wrapper">
+
+    <!-- Duas List -->
+    <div class="steps-list">
+      <div class="manasik-title">
+        <h1>Duas</h1>
+      </div>
+      <ul class="steps">
+        <li class="step" onclick="showContent('general')">1- General Duas</li>
+        <li class="step" onclick="showContent('repentance')">2- Duas of Forgiveness & Repentance</li>
+        <li class="step" onclick="showContent('need')">3- Duas for Needs</li>
+        <li class="step" onclick="showContent('rizq')">4- Duas for Sustenance</li>
+        <li class="step" onclick="showContent('healing')">5- Duas for Healing</li>
+        <li class="step" onclick="showContent('protection')">6- Duas for Protection</li>
+      </ul>
+    </div>
+
+    <!-- Duas Content -->
+    <div class="content-text">
+      <div id="general" class="manasik-info">
+        <h2 class="title">General Duas</h2>
+        <p>
+          1. Allahumma inni as'aluka min fadhlika wa rahmatika.<br><br>
+          2. Allahumma make us among the people of your Paradise and forgive our past and future sins.<br><br>
+          3. Allahumma make us among those who listen and follow the best of speech.
+        </p>
+      </div>
+
+      <div id="repentance" class="manasik-info" style="display:none;">
+        <h2 class="title">Duas of Forgiveness & Repentance</h2>
+        <p>
+          1. Allahumma forgive me and accept my repentance. Indeed, You are the Most Forgiving, Most Merciful.<br><br>
+          2. Our Lord, we have wronged ourselves. If You do not forgive us and have mercy upon us, we will be among the losers.<br><br>
+          3. Astaghfirullah al-‘Azim alladhi la ilaha illa Huwa, Al-Hayy Al-Qayyum, wa atubu ilayh.
+        </p>
+      </div>
+
+      <div id="need" class="manasik-info" style="display:none;">
+        <h2 class="title">Duas for Needs</h2>
+        <p>
+          1. Allahumma make things easy for us and facilitate what is difficult.<br><br>
+          2. Allahumma open the doors of Your mercy and grant me success in fulfilling my needs.<br><br>
+          3. Allahumma I ask You from Your great bounty to ease what is difficult for me.
+        </p>
+      </div>
+
+      <div id="rizq" class="manasik-info" style="display:none;">
+        <h2 class="title">Duas for Sustenance</h2>
+        <p>
+          1. Allahumma provide for me from sources I do not expect.<br><br>
+          2. Allahumma bless my provision and expand my life.<br><br>
+          3. Allahumma grant me abundant, pure, and blessed sustenance.
+        </p>
+      </div>
+
+      <div id="healing" class="manasik-info" style="display:none;">
+        <h2 class="title">Duas for Healing</h2>
+        <p>
+          1. Allahumma, Lord of mankind, remove the illness and cure, for You are the Curer, there is no cure except Your cure.<br><br>
+          2. Allahumma grant me wellness in my body and mind and make me among the healed.<br><br>
+          3. Bismillah, with whose name nothing harms in the earth or the sky.
+        </p>
+      </div>
+
+      <div id="protection" class="manasik-info" style="display:none;">
+        <h2 class="title">Duas for Protection</h2>
+        <p>
+          1. Bismillah, with whose name nothing harms in the earth or the sky, and He is the All-Hearing, All-Knowing.<br><br>
+          2. I seek refuge in the perfect words of Allah from the evil of what He has created.<br><br>
+          3. Allahumma protect me from in front of me, behind me, on my right, on my left, above me, and beneath me.<br><br>
+          4. Allahumma protect me from all harm and keep me under Your care and protection.
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function showContent(contentId) {
+      var allContents = document.querySelectorAll('.manasik-info');
+      allContents.forEach(function(content) {
+        content.style.display = 'none';
+      });
+
+      var contentToShow = document.getElementById(contentId);
+      contentToShow.style.display = 'block';
+
+      var steps = document.querySelectorAll('.step');
+      steps.forEach(function(step) {
+        step.classList.remove('active');
+      });
+
+      var activeStep = document.querySelector('[onclick="showContent(\'' + contentId + '\')"]');
+      activeStep.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
